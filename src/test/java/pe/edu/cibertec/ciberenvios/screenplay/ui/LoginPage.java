@@ -7,4 +7,12 @@ public class LoginPage {
 
     public static final Target TITULO = Target.the("título del login")
             .located(AppiumBy.id("lbl_titulo_login"));
+    public static final Target CAMPO_USUARIO = Target.the("campo de usuario")
+            .located(AppiumBy.id("inp_usuario"));
+    public static final Target CAMPO_CLAVE = Target.the("campo de contraseña")
+            .located(AppiumBy.id("inp_clave"));
+    public static final Target BOTON_INGRESAR = Target.the("botón ingresar")
+            .located(AppiumBy.id("btn_ingresar"));
+    public static final Target MENSAJE_ERROR = Target.the("mensaje de error")
+            .locatedBy("//*[contains(@resource-id,':id/err_')]");
 }
