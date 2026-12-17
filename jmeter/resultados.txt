@@ -1,0 +1,3 @@
+Peticiones ejecutadas: 50
+Tiempo promedio (ms): 183
+Porcentaje de error: 0.00%
